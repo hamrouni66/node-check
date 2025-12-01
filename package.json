@@ -1,0 +1,20 @@
+{
+  "name": "check-node",
+  "version": "1.0.0",
+  "description": "checkpoint nodejs",
+  "keywords": [
+    "node",
+    "npm"
+  ],
+  "license": "ISC",
+  "author": "hamrouni",
+  "type": "commonjs",
+  "main": "server",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "generate-password": "^1.7.1",
+    "nodemailer": "^7.0.11"
+  }
+}
